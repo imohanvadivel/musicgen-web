@@ -1,0 +1,30 @@
+@charset "UTF-8";
+@import url(./reset.css);
+@import url(./type.css);
+@import url(./variables.css);
+@import url(./colors.css);
+@import url(./mediaQueries.css);
+@import url(./portfolio.css);
+
+html {
+	font-family: var(--sans-font-stack);
+	font-size: var(--font-size-small);
+	background-color: var(--color-bg);
+	color: var(--color-text);
+	line-height: 1.5;
+}
+
+a {
+	text-decoration: underline;
+	color: var(--color-text);
+	text-underline-position: from-font;
+	text-underline-thickness: 0.0625rem;
+	text-decoration-color: var(--color-text-tertiary);
+	white-space: nowrap;
+}
+
+a:hover {
+	text-decoration: underline;
+	text-decoration-color: var(--color-text-brand);
+	text-underline-thickness: 0.5rem;
+}
